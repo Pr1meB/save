@@ -14,28 +14,29 @@ This is the easiest method and provides the best performance.
     *   Choose **Block Adult Content & Malware**.
 3.  **Turn it On:** Go back to the main screen and toggle the big switch to **Connected**.
 
----
+## Option 2: The Android "Lockdown" Method (Hard to Remove)
 
-## Option 2: Native Android Settings (No App Required)
-If you have **Android 9 or newer**, you can set this up directly in your settings.
+Since Android doesn't use configuration files, the best way to make the blocker hard to remove is to use Android's built-in **Always-on VPN killswitch** combined with an **App Locker delay**.
 
-1.  Open **Settings**.
-2.  Go to **Network & Internet** (or Connections).
-3.  Tap **More connection settings** > **Private DNS**.
-4.  Select **Private DNS provider hostname**.
-5.  Enter: `family-filter-dns.cleanbrowsing.org`
-6.  Tap **Save**.
+### Step 1: Force the Filter (The Killswitch)
+This makes it so if the filter is turned off, your phone loses internet access completely.
 
----
+1. Install the **1.1.1.1 + WARP** app (by Cloudflare) from the Play Store.
+2. Open the app, go to Settings (three lines) > Advanced > Connection options > DNS Settings > select **1.1.1.1 for Families** > **Block Adult Content & Malware**.
+3. Connect the app.
+4. Now, go to your Android **Settings** > **Network & Internet** (or Connections) > **VPN**.
+5. Tap the **Gear icon** next to the 1.1.1.1 app.
+6. Turn ON **Always-on VPN**.
+7. Turn ON **Block connections without VPN**.
 
-## Option 3: iOS (iPhone/iPad) Profile
-If you don't want to use the app on an iPhone:
+*Now, if you try to toggle the app off in a moment of weakness, your phone's internet will instantly stop working until you turn it back on.*
 
-1.  Open Safari and go to [CleanBrowsing Filters](https://cleanbrowsing.org/filters/).
-2.  Download the **Family Filter** mobile configuration profile.
-3.  Go to **Settings** > **Profile Downloaded** and tap **Install**.
+### Step 2: The "Long Process" (AppLock Delay)
+To make it a truly long process to disable the killswitch, you lock your Android Settings behind a timer.
 
----
+1. Download a digital wellbeing app like **AppBlock** or **Stay Focused** from the Play Store.
+2. Create a rule to block your phone's **Settings** app and the **1.1.1.1** app.
+3. Turn on the **Strict Mode** (in AppBlock) or a **Time Delay / Wait Timer** to unlock. 
+4. Set the timer to something painful, like **12 or 24 hours**.
 
-### Why this works:
-These settings point your phone's internet requests to a "clean" directory. When you try to access a blocked site, the DNS server simply says "that site doesn't exist," preventing it from loading entirely.
+**The Result:** If you want to remove the porn blocker, you have to request to unlock your Settings, wait an entire 12-24 hours for the timer to finish, and only then can you turn off the VPN killswitch. This is usually enough time for the urge to pass.
